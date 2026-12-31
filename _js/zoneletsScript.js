@@ -39,7 +39,7 @@ let postsArray = [
 ["posts/2026-01-09-Doctor-Who-and-the-Distinct-Lack-of-Data-Protection-Regulations.html"],
 ["posts/2025-06-26-Deterring-activity-on-hacking-forums-part-2.html"],
 ["posts/2025-06-12-Deterring-activity-on-hacking-forums-part-1.html"],
-["posts/2024-11-10-The-time-they-let-me-talk-at-a-respected-cybersecurity-conference.html"],
+//["posts/2024-11-10-The-time-they-let-me-talk-at-a-respected-cybersecurity-conference.html"],
 ["posts/2023-08-08-Escaping-the-Reverse-Bear-CAPTCHA.html"],
 //["posts/2023-07-31-Is-Instagram-Threads-Falling-Apart-at-the-Seams.html"],
 ["posts/2023-06-07-How-to-make-a-flower-identifying-neural-network-that-won't-kill-you-once-the-robot-uprising-comes.html"],
